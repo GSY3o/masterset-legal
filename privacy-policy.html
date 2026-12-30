@@ -17,10 +17,10 @@
 <body>
 
 <h1>Politique de confidentialité</h1>
-<p class="updated">Dernière mise à jour : septembre 2026</p>
+<p class="updated">Dernière mise à jour : décembre 2026</p>
 
 <div class="notice">
-Le compte MasterSet est entièrement optionnel. Les données décrites ci-dessous ne sont collectées que si tu choisis de créer un compte.
+Le compte MasterSet est entièrement optionnel. Les données décrites ci-dessous ne sont collectées que si tu choisis de créer un compte. Seule exception : les informations techniques liées au scan, décrites dans « Scan de cartes et notifications ».
 </div>
 
 <h2>1. Responsable du traitement</h2>
@@ -29,14 +29,21 @@ Le compte MasterSet est entièrement optionnel. Les données décrites ci-dessou
 <h2>2. Données collectées</h2>
 <p>Si tu utilises l'application sans créer de compte, aucune donnée personnelle n'est collectée : ta collection reste uniquement stockée sur ton appareil.
 
-Si tu crées un compte, nous collectons : ton adresse email (utilisée pour l'authentification, via Firebase Authentication — nous ne voyons jamais ton mot de passe en clair — et associée à ton document de collection dans la base de données, afin de pouvoir retrouver et gérer ton compte en cas de demande de support) ; les données de ta collection (cartes et produits scellés possédés, quantités, états, notes, historique de valeur) que tu choisis de synchroniser dans le cloud ; un identifiant technique (uid) transmis à RevenueCat uniquement si tu souscris à l'offre Premium, afin de rattacher ton abonnement à ton compte.
+Si tu crées un compte via Sign in with Apple ou Google Sign-In (Firebase Authentication — nous ne recevons jamais ton mot de passe Apple/Google), nous collectons : ton adresse email, associée à ton document de collection dans la base de données, afin de pouvoir retrouver et gérer ton compte en cas de demande de support ; les données de ta collection (cartes et produits scellés possédés, quantités, états, notes, historique de valeur) que tu choisis de synchroniser dans le cloud ; un identifiant technique (uid) transmis à RevenueCat uniquement si tu souscris à l'offre Premium, afin de rattacher ton abonnement à ton compte.
 
-Nous ne collectons ni géolocalisation, ni contacts, ni aucune autre donnée que celles listées ci-dessus.</p>
+Nous ne collectons ni géolocalisation, ni contacts, ni aucune autre donnée que celles listées ci-dessus. Seule exception : les informations techniques liées au scan, décrites dans « Scan de cartes et notifications ».</p>
+
+<h2>Scan de cartes et notifications</h2>
+<p>Le scan utilise l'appareil photo, seulement si tu l'autorises. Les photos prises pour le scan sont analysées sur ton téléphone, puis effacées : elles ne sont ni conservées, ni envoyées. Seuls le nom et le numéro lus sur la carte servent ensuite à la chercher dans le catalogue en ligne.
+
+La lecture du texte utilise ML Kit, un composant de Google. Il peut transmettre à Google des informations techniques, à des fins de diagnostic et de statistiques d'utilisation : modèle et version du téléphone, version de l'application, temps de lecture, erreurs, et un identifiant lié à l'installation, qui ne vise pas à t'identifier. Aucune image n'en fait partie. Si tu n'utilises pas le scan, ce composant ne sert pas.
+
+Si tu es connecté et que tu acceptes les notifications, un identifiant de notification propre à ton appareil est enregistré avec ton compte, uniquement pour t'envoyer les alertes que tu as demandées.</p>
 
 <h2>3. Finalités du traitement</h2>
 <p>Ces données sont utilisées exclusivement pour : permettre la connexion à ton compte ; sauvegarder et synchroniser ta collection entre tes appareils ; gérer ton abonnement Premium si tu y souscris.
 
-Aucune donnée n'est utilisée à des fins publicitaires, de profilage ou de revente à des tiers. L'application ne contient aucun SDK publicitaire ni outil d'analyse/tracking tiers.</p>
+Aucune donnée n'est utilisée à des fins publicitaires, de profilage ou de revente à des tiers. L'application ne contient aucun SDK publicitaire ni outil d'analyse/tracking tiers. Seule exception : les informations techniques liées au scan, décrites dans « Scan de cartes et notifications ».</p>
 
 <h2>4. Base légale</h2>
 <p>Le traitement repose sur ton consentement (la création de compte est un choix libre et optionnel) ainsi que, pour la gestion d'un éventuel abonnement Premium, sur l'exécution du contrat d'abonnement.</p>
@@ -44,10 +51,10 @@ Aucune donnée n'est utilisée à des fins publicitaires, de profilage ou de rev
 <h2>5. Destinataires des données</h2>
 <p>Tes données sont hébergées par Google Firebase (authentification et base de données Cloud Firestore), dont la base de données est localisée dans l'Union Européenne (région eur3 — Belgique/Pays-Bas). Si tu souscris à l'offre Premium, ton identifiant (uid) est également transmis à RevenueCat, notre prestataire de gestion d'abonnements, dont les serveurs peuvent être situés en dehors de l'Union Européenne. Aucun autre tiers n'a accès à tes données.
 
-Les éventuels transferts hors UE (notamment via RevenueCat) sont encadrés par les clauses contractuelles types de la Commission européenne ou un mécanisme équivalent.</p>
+Les éventuels transferts hors UE (notamment via RevenueCat) sont encadrés par les clauses contractuelles types de la Commission européenne ou un mécanisme équivalent. Seule exception : les informations techniques liées au scan, décrites dans « Scan de cartes et notifications ».</p>
 
 <h2>6. Durée de conservation</h2>
-<p>Tes données sont conservées tant que ton compte existe. Tu peux supprimer ton compte et l'ensemble des données associées à tout moment, directement depuis l'application (onglet Compte → « Supprimer mon compte et mes données »), ou en nous contactant à mastersetsupport@gmail.com si tu préfères — nous y procédons alors dans les meilleurs délais.</p>
+<p>Tes données sont conservées tant que ton compte existe. Tu peux supprimer ton compte et l'ensemble des données associées à tout moment, directement depuis l'application (onglet Compte → « Supprimer mon compte et mes données »), ou en nous contactant à mastersetsupport@gmail.com si tu préfères — nous y procédons alors dans les meilleurs délais. Des copies de sauvegarde de la base de données sont conservées 7 jours : après une suppression, tes données en disparaissent donc au plus tard 7 jours après.</p>
 
 <h2>7. Sécurité des données</h2>
 <p>L'accès à tes données dans Cloud Firestore est strictement limité à ton propre compte : les règles de sécurité serveur empêchent tout autre utilisateur, y compris un autre compte MasterSet, de lire ou modifier tes données. Les échanges avec nos serveurs sont chiffrés (HTTPS/TLS).</p>
@@ -56,7 +63,7 @@ Les éventuels transferts hors UE (notamment via RevenueCat) sont encadrés par 
 <p>Conformément au Règlement Général sur la Protection des Données (RGPD), tu disposes d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de tes données. Le droit à la portabilité peut être exercé directement dans l'application via l'export CSV de ta collection (Options). Pour tout autre droit, contacte-nous à mastersetsupport@gmail.com. Tu disposes également du droit d'introduire une réclamation auprès de la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>) si tu estimes que tes droits ne sont pas respectés.</p>
 
 <h2>9. Cookies et traceurs</h2>
-<p>L'application ne dépose aucun cookie publicitaire et n'intègre aucun outil d'analyse ou de tracking tiers (pas de Firebase Analytics, pas de Crashlytics, pas de régie publicitaire).</p>
+<p>L'application ne dépose aucun cookie publicitaire et n'intègre aucun outil d'analyse ou de tracking tiers (pas de Firebase Analytics, pas de Crashlytics, pas de régie publicitaire). Seule exception : les informations techniques liées au scan, décrites dans « Scan de cartes et notifications ».</p>
 
 <h2>10. Modification de cette politique</h2>
 <p>Cette politique peut être amenée à évoluer. La version en vigueur est celle consultable directement dans l'application. En cas de changement substantiel, une nouvelle acceptation pourra t'être demandée.</p>
